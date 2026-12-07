@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "source": "grafana",
+    "origin": "https://brc-analytics.org/",
+    "start_date": "2026-11-01",
+    "end_date": "2026-11-30",
+    "fetched_at": "2026-12-07T18:16:17.119386",
+    "data_points_count": 8
+  },
+  "summary": {
+    "total_landings": 11,
+    "unique_workflows": 6,
+    "unique_dbkeys": 7
+  },
+  "by_workflow": {
+    "annotation-braker3": 3,
+    "haploid-variant-calling-wgs-pe": 1,
+    "ploidy-aware-genotype-calling": 1,
+    "amr_gene_detection": 1,
+    "assembly-with-flye": 1,
+    "bacterial-genome-assembly": 4
+  },
+  "by_category": {
+    "Other": 10,
+    "Variant Calling": 1
+  },
+  "by_community": {
+    "Protists": 3,
+    "Bacteria": 1,
+    "Vectors": 1,
+    "Hosts": 1,
+    "Other": 5
+  },
+  "by_dbkey": {
+    "GCA_000188675.2": 1,
+    "GCF_000002415.2": 1,
+    "GCF_000002725.2": 1,
+    "GCF_000195955.2": 1,
+    "GCF_013758885.1": 1,
+    "GCF_014108235.1": 1,
+    "unknown": 5
+  }
+}
